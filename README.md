@@ -8,4 +8,4 @@
 Скачайте `lg.html` и откройте в браузере.
 
 ## Новости
-Telegram: https://t.me/HerModss
+Telegram: https://t.me/HerHuD
